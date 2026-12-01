@@ -2,12 +2,12 @@
   <a href="https://github.com/clashnext/Clash" title="Clash Next：本月推荐与变更笔记">
 <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/276acb08-0a07-4f6b-b646-6ef68fb004ca" />
   </a>
-  <h1>Clash Next：本月推荐与变更笔记 (2026年11月更新)</h1>
+  <h1>Clash Next：本月推荐与变更笔记 (2026年12月更新)</h1>
   <p>
     <b>推荐 / 不推荐双栏 + 从零到可用时间线</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.12-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
